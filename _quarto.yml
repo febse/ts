@@ -31,6 +31,7 @@ book:
         - 04-ARMA.ipynb
         - 06-AIC.ipynb
         - 06-ARIMA-Forecasting.ipynb
+        - 07-Unit-Root-Tests.ipynb
     - references.qmd
 
 bibliography: references.bib
