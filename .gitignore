@@ -65,3 +65,6 @@ lit/
 /assignments/
 /media/
 __pycache__*
+
+# Quarto extensions (installed from quarto-extensions.txt)
+_extensions/

@@ -1,6 +1,8 @@
 project:
   type: book
   output-dir: _site
+  resources:
+    - posters/
 
 book:
   title: "Introduction to Time Series Analysis"
@@ -32,9 +34,16 @@ book:
         - 06-AIC.ipynb
         - 06-ARIMA-Forecasting.ipynb
         - 07-Unit-Root-Tests.ipynb
+        - 07b-KPSS.ipynb
     - references.qmd
 
 bibliography: references.bib
+
+filters:
+  - cfvideo
+
+videos-url: "https://manim-videos.manim-videos.workers.dev/videos/{id}.mp4"
+videos-poster-default: posters/default.svg
 
 format:
   html:
