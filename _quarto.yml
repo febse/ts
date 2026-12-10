@@ -33,6 +33,7 @@ book:
         - 04-ARMA.ipynb
         - 06-AIC.ipynb
         - 06-ARIMA-Forecasting.ipynb
+        - 06b-Spurious-Regression.ipynb
         - 07-Unit-Root-Tests.ipynb
         - 07b-KPSS.ipynb
     - references.qmd
