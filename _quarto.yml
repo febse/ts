@@ -31,6 +31,7 @@ book:
       chapters:
         - 03-AR1-Variance-Simulation.ipynb
         - 04-ARMA.ipynb
+        - 05b-Differences.ipynb
         - 06-AIC.ipynb
         - 06-ARIMA-Forecasting.ipynb
         - 06b-Spurious-Regression.ipynb
