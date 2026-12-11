@@ -62,10 +62,10 @@ $$
 Може да се покаже, че оценките за $\beta_1$ и $\beta_2$ са:
 
 $$
-\begin{align*}
+\begin{aligned}
 \hat{\beta}_2 & = \frac{\overline{x y} - \bar{x} \bar{y}}{\overline{x^2} - \bar{x}^2} \\
 \hat{\beta}_1 & = \bar{y} - \hat{\beta}_2 \bar{x}
-\end{align*}
+\end{aligned}
 $$
 За да приложите тази формула, пресметнете за всяко наблюдение $x_i y_i$, $x_i^2$ и $\bar{x}^2$:
 
