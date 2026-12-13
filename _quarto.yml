@@ -41,6 +41,9 @@ book:
         - 06b-Spurious-Regression.ipynb
         - 07-Unit-Root-Tests.ipynb
         - 07b-KPSS.ipynb
+    - part: "Volatility Models"
+      chapters:
+        - 08-GARCH.ipynb
     - references.qmd
 
 bibliography: references.bib
