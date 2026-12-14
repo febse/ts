@@ -44,6 +44,11 @@ book:
     - part: "Volatility Models"
       chapters:
         - 08-GARCH.ipynb
+    # - part: "Seasonality and Spectral Analysis"
+    #   chapters:
+    #     - 09-Seasonality.ipynb
+    #     - 10-Spectral-Analysis.ipynb
+    #     - 11-Fourier-Regression.ipynb
     - references.qmd
 
 bibliography: references.bib

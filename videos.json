@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T16:28:06+02:00",
+  "updated_at": "2026-12-13T23:38:34+02:00",
   "videos": {
     "labour/elasticity-labour-demand-bg": {
       "topic": "labour",
@@ -104,10 +104,10 @@
       "topic": "stats",
       "source": "media/stats/videos/bivariate_normal/1080p30/BivariateMarginals.mp4",
       "suffix": ".mp4",
-      "bytes": 6104717,
-      "sha256": "dba490996b99f204b4b5280b743249f9db88450d57c39e66eac2844c28c0cc91",
-      "updated_at": "2026-12-09T23:24:23+02:00",
-      "deployed_at": "2026-12-09T23:33:52+02:00"
+      "bytes": 4869696,
+      "sha256": "d4611e4b0aacbf6fe8cdc6282b53c94e21af93a50141c97b219d9423c094e358",
+      "updated_at": "2026-12-12T20:33:35+02:00",
+      "deployed_at": "2026-12-12T20:33:59+02:00"
     },
     "stats/chain-rule-areas": {
       "topic": "stats",
@@ -180,6 +180,15 @@
       "sha256": "1d2e17d9f9a27dbd5abda5a8489adbe31cf6c61ce84f89be388539865adf2331",
       "updated_at": "2026-12-09T23:28:43+02:00",
       "deployed_at": "2026-12-09T23:33:52+02:00"
+    },
+    "stats/empirical-correlation": {
+      "topic": "stats",
+      "source": "media/stats/videos/correlation/1080p30/EmpiricalCorrelation_chapters.mp4",
+      "suffix": ".mp4",
+      "bytes": 7764041,
+      "sha256": "145470d00eb6f8785f06b13277f36319243cd5a7bfa63804804a707a57d0a4cf",
+      "updated_at": "2026-12-13T17:30:29+02:00",
+      "deployed_at": "2026-12-13T17:30:53+02:00"
     },
     "stats/expected-value": {
       "topic": "stats",
@@ -289,6 +298,15 @@
       "updated_at": "2026-12-12T11:26:50+02:00",
       "deployed_at": "2026-12-12T11:27:34+02:00"
     },
+    "stats/poisson-limit": {
+      "topic": "stats",
+      "source": "media/stats/videos/poisson_limit/1080p30/PoissonLimit_chapters.mp4",
+      "suffix": ".mp4",
+      "bytes": 5288467,
+      "sha256": "fff22c5cc9d94e4bc64d3723852212e9f169908a1794d5d10f8c5c8603dce713",
+      "updated_at": "2026-12-13T20:38:34+02:00",
+      "deployed_at": "2026-12-13T20:38:59+02:00"
+    },
     "stats/portfolio-two-stocks": {
       "topic": "stats",
       "source": "media/stats/videos/portfolio_two_stocks/1080p30/PortfolioTwoStocks.mp4",
@@ -297,6 +315,15 @@
       "sha256": "7e21386e0b6b15d26a40336ca29ab4ada32423b29a406808c7c9eabe95281e9e",
       "updated_at": "2026-12-10T08:22:28+02:00",
       "deployed_at": "2026-12-10T08:22:50+02:00"
+    },
+    "stats/qq-plot": {
+      "topic": "stats",
+      "source": "media/stats/videos/qq_plot/1080p30/QQPlot_chapters.mp4",
+      "suffix": ".mp4",
+      "bytes": 10462217,
+      "sha256": "b3a3436d09822f390585d6badceb5d4a925f0d594b5acffdb6386d4ef961ce7d",
+      "updated_at": "2026-12-13T23:38:08+02:00",
+      "deployed_at": "2026-12-13T23:38:34+02:00"
     },
     "stats/random-variable": {
       "topic": "stats",
@@ -343,6 +370,15 @@
       "updated_at": "2026-12-09T23:32:47+02:00",
       "deployed_at": "2026-12-09T23:33:52+02:00"
     },
+    "ts/dot-product": {
+      "topic": "ts",
+      "source": "media/ts/videos/dot_product/1080p30/DotProduct.mp4",
+      "suffix": ".mp4",
+      "bytes": 3828905,
+      "sha256": "8fbeb19c149ac23674c4e70a819a7dcff0fe19d5e538457d8a0e7269b548e6e8",
+      "updated_at": "2026-12-13T12:28:07+02:00",
+      "deployed_at": "2026-12-13T12:28:49+02:00"
+    },
     "ts/ergodic-ar1": {
       "topic": "ts",
       "source": "media/ts/videos/ergodicity/1080p30/ErgodicAR1.mp4",
@@ -378,6 +414,15 @@
       "sha256": "2c09e9597bd610b82fddbf6d2fe0f96622e881825109f46871294416e3083fe0",
       "updated_at": "2026-12-09T23:23:14+02:00",
       "deployed_at": "2026-12-09T23:33:52+02:00"
+    },
+    "ts/frequency-zero": {
+      "topic": "ts",
+      "source": "media/ts/videos/frequency_zero/1080p30/FrequencyZero.mp4",
+      "suffix": ".mp4",
+      "bytes": 2419081,
+      "sha256": "229668de7f813d1702cf7859590530c3780b2d21d0024e9f3e595f2412acc4c2",
+      "updated_at": "2026-12-13T12:39:20+02:00",
+      "deployed_at": "2026-12-13T12:39:39+02:00"
     },
     "ts/integration": {
       "topic": "ts",
@@ -423,6 +468,51 @@
       "sha256": "400d635e0ca0d0a67fd6a01dac17e16f72e854f1f50dacd904b6590d14d35b77",
       "updated_at": "2026-12-09T21:10:32+02:00",
       "deployed_at": "2026-12-09T21:10:54+02:00"
+    },
+    "ts/phase-remedy": {
+      "topic": "ts",
+      "source": "media/ts/videos/phase_remedy/1080p30/PhaseRemedy.mp4",
+      "suffix": ".mp4",
+      "bytes": 5776794,
+      "sha256": "6b33e738fc987a32a99957a13b61f9b50b9a118f8eacb36be2e43d8f0eecef08",
+      "updated_at": "2026-12-13T16:18:41+02:00",
+      "deployed_at": "2026-12-13T16:19:03+02:00"
+    },
+    "ts/phase-shift": {
+      "topic": "ts",
+      "source": "media/ts/videos/phase_shift/1080p30/PhaseShift.mp4",
+      "suffix": ".mp4",
+      "bytes": 2255918,
+      "sha256": "ff58f14978628ec8290fbeb83e2146d29d3739f70eb49c7ff9392f2720c9e46b",
+      "updated_at": "2026-12-13T16:17:59+02:00",
+      "deployed_at": "2026-12-13T16:19:03+02:00"
+    },
+    "ts/sine-cosine": {
+      "topic": "ts",
+      "source": "media/ts/videos/sine_cosine/1080p30/SineCosine.mp4",
+      "suffix": ".mp4",
+      "bytes": 6566506,
+      "sha256": "01a67584653fcdb6bf1d970f5fb6e68973bf02deedae338361a82faa1c9072fe",
+      "updated_at": "2026-12-13T10:49:22+02:00",
+      "deployed_at": "2026-12-13T10:49:41+02:00"
+    },
+    "ts/sine-similarity": {
+      "topic": "ts",
+      "source": "media/ts/videos/sine_similarity/1080p30/SineSimilarity.mp4",
+      "suffix": ".mp4",
+      "bytes": 3770776,
+      "sha256": "95a47fcb28c315db084c1bef909b435e106f92fd543b7252d547ad3bade167b2",
+      "updated_at": "2026-12-13T12:28:28+02:00",
+      "deployed_at": "2026-12-13T12:28:49+02:00"
+    },
+    "ts/sine-sum": {
+      "topic": "ts",
+      "source": "media/ts/videos/sine_sum/1080p30/SineSum.mp4",
+      "suffix": ".mp4",
+      "bytes": 5792872,
+      "sha256": "e48180f3341450d8bf5481f6ade8a735fe1e166113582b505f13ed74a50d42ee",
+      "updated_at": "2026-12-13T12:43:51+02:00",
+      "deployed_at": "2026-12-13T12:44:08+02:00"
     }
   }
 }
