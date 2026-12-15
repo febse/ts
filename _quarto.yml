@@ -23,32 +23,32 @@ book:
     - 00-Statistics-Review.ipynb
     - part: "Linear Difference Equations"
       chapters:
-        - 01a-Homogeneous-Linear-Difference-Equations.ipynb
-        - 01b-Non-Homogeneous-Difference-Equations.ipynb
-        - 01c-AR2-Stationarity.ipynb
+        - 01-01-Homogeneous-Linear-Difference-Equations.ipynb
+        - 01-02-Non-Homogeneous-Difference-Equations.ipynb
+        - 01-03-AR2-Stationarity.ipynb
     - part: "ARMA Models"
       chapters:
-        - 02-Stationarity-Ergodicity.ipynb
-        - 04a-White-Noise-ACF.ipynb
-        - 04b-AR-Processes.ipynb
-        - 04c-MA-Processes.ipynb
-        - 03-AR1-Variance-Simulation.ipynb
-        - 06-AIC.ipynb
+        - 02-01-Stationarity-Ergodicity.ipynb
+        - 02-02-White-Noise-ACF.ipynb
+        - 02-03-AR-Processes.ipynb
+        - 02-04-MA-Processes.ipynb
+        - 02-05-AR1-Variance-Simulation.ipynb
+        - 02-06-AIC.ipynb
     - part: "Integrated Processes and Unit Roots"
       chapters:
-        - 05b-Differences.ipynb
-        - 06-ARIMA-Forecasting.ipynb
-        - 06b-Spurious-Regression.ipynb
-        - 07-Unit-Root-Tests.ipynb
-        - 07b-KPSS.ipynb
+        - 03-01-Differences.ipynb
+        - 03-02-ARIMA-Forecasting.ipynb
+        - 03-03-Spurious-Regression.ipynb
+        - 03-04-ADF-Test.ipynb
+        - 03-05-KPSS.ipynb
     - part: "Volatility Models"
       chapters:
-        - 08-GARCH.ipynb
+        - 04-01-GARCH.ipynb
     # - part: "Seasonality and Spectral Analysis"
     #   chapters:
-    #     - 09-Seasonality.ipynb
-    #     - 10-Spectral-Analysis.ipynb
-    #     - 11-Fourier-Regression.ipynb
+    #     - 05-01-Seasonality.ipynb
+    #     - 05-02-Spectral-Analysis.ipynb
+    #     - 05-03-Fourier-Regression.ipynb
     - references.qmd
 
 bibliography: references.bib
