@@ -26,11 +26,11 @@
 
 ## 03-05-KPSS
 
-- [ ] Re-render the two KPSS videos (`ts/kpss-numerator` and `ts/kpss-volatility`) with the notation used in the text. The videos use the symbols the other way round:
-  - white noise shocks: $e_t$ (now $\varepsilon_t$ in both videos)
-  - residuals: $\hat{\varepsilon}_t = x_t - \bar{x}$ and $S_t = \sum_{i \leq t} \hat{\varepsilon}_i$ (now $e_t$ and $e_i$ in `ts/kpss-numerator`)
+- [ ] Re-render the two KPSS videos (`ts/kpss-numerator` and `ts/kpss-volatility`) with the notation used in the text:
+  - white noise shocks of the random walk: $u_t$ (now $\varepsilon_t$ in both videos)
+  - residuals $e_t = x_t - \bar{x}$ and $S_t = \sum_{i \leq t} e_i$ already match the text
 
-  Then delete the sentence "In the first two videos the symbols are the other way round ..." above the videos in 03-05-KPSS.
+  Then delete the sentence "In the first two videos the white noise shocks ..." above the videos in 03-05-KPSS.
 
 ## 05-ARMA-Fitting
 
