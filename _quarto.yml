@@ -43,13 +43,18 @@ book:
         - 03-05-KPSS.ipynb
     - part: "Volatility Models"
       chapters:
-        - 04-01-GARCH.ipynb
+        - 04-01a-Volatility-Descriptive.ipynb
+        - 04-01b-Volatility-Diagnostics.ipynb
+        - 04-01c-GARCH.ipynb
     # - part: "Seasonality and Spectral Analysis"
     #   chapters:
     #     - 05-01-Seasonality.ipynb
     #     - 05-02-Spectral-Analysis.ipynb
     #     - 05-03-Fourier-Regression.ipynb
     - references.qmd
+  appendices:
+    - A-01-Log-Approximation.ipynb
+    - A-02-Law-of-Iterated-Expectations.ipynb
 
 bibliography: references.bib
 
