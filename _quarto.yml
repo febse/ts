@@ -34,6 +34,7 @@ book:
         - 02-04-MA-Processes.ipynb
         - 02-05-AR1-Variance-Simulation.ipynb
         - 02-06-AIC.ipynb
+        - 02-07-AR1-Shocks.ipynb
     - part: "Integrated Processes and Unit Roots"
       chapters:
         - 03-01-Differences.ipynb
