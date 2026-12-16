@@ -34,14 +34,14 @@ book:
         - 02-04-MA-Processes.ipynb
         - 02-05-AR1-Variance-Simulation.ipynb
         - 02-06-AIC.ipynb
-        - 02-07-AR1-Shocks.ipynb
+        - 02-07-AR1-Mean-Reversion.ipynb
     - part: "Integrated Processes and Unit Roots"
       chapters:
         - 03-01-Differences.ipynb
         - 03-02-ARIMA-Forecasting.ipynb
         - 03-03-Spurious-Regression.ipynb
         - 03-04-ADF-Test.ipynb
-        - 03-05-KPSS.ipynb
+        - 03-05-KPSS.ipynb        
     - part: "Volatility Models"
       chapters:
         - 04-01a-Volatility-Descriptive.ipynb
