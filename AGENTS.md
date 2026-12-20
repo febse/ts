@@ -21,11 +21,13 @@ management and GitHub Actions for CI build checks and GitHub Pages publishing.
 ## Structure
 
 - `index.qmd` — book landing page.
-- `_quarto.yml` — Quarto book configuration.
+- `_quarto.yml` — Quarto book configuration: only course-specific values (title, author, chapters, theme overrides); the shared settings come from the `courses` project type (`project: type: courses`, extension `febse/quarto-courses`).
 - `_variables.yml` — reusable Quarto variables (site URL, repo links).
 - `references.qmd` / `references.bib` — bibliography.
-- `.github/workflows/pr-build.yml` — renders the book on every PR to `main` as a build check.
-- `.github/workflows/publish.yml` — renders and publishes the book to GitHub Pages on push to `main`.
+- `.github/workflows/pr-build.yml` — stub that calls the reusable build workflow of `febse/course-workflows` (renders the book on every PR to `main`).
+- `.github/workflows/publish.yml` — stub that calls the reusable publish workflow of `febse/course-workflows` (renders and publishes to GitHub Pages on push to `main`).
+- `quarto-extensions.txt` — pinned Quarto extensions; `pyproject.toml` pins `febse/course-lib` (`uv run course-strip-metadata` is used by `.githooks/pre-commit`).
+- Boxes, notes, videos and solutions follow the rules in the `AGENTS.md` of the `courses` extension (`_extensions/febse/courses/AGENTS.md` after installing).
 - `pyproject.toml` / `environment.yml` — Python dependencies (uv / conda).
 
 ## Project Rules

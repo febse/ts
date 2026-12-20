@@ -1,3 +1,6 @@
 url: https://febse.github.io/ts/
 github: https://github.com/febse/ts/
 githubHttps: https://github.com/febse/ts.git
+
+# Solutions are shown in all chapters (the courses extension hides them after this chapter).
+lastSolutionChapter: "99-99"

@@ -5,6 +5,7 @@ description = "Add your description here"
 readme = "README.md"
 requires-python = ">=3.13"
 dependencies = [
+    "course-lib",
     "arch>=8.0.0",
     "dash>=3.3.0",
     "eurostatapiclient>=0.3.0",
@@ -23,3 +24,6 @@ dependencies = [
     "xlrd>=2.0.2",
     "yfinance>=0.2.66",
 ]
+
+[tool.uv.sources]
+course-lib = { git = "https://github.com/febse/course-lib", tag = "v0.2.0" }

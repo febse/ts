@@ -1,6 +1,5 @@
 project:
-  type: book
-  output-dir: _site
+  type: courses
   resources:
     - posters/
 
@@ -8,7 +7,6 @@ book:
   title: "Introduction to Time Series Analysis"
   subtitle: "Lecture and class notebooks"
   author: "Boyko Amarov"
-  date: last-modified
   date-format: "D MMMM YYYY"
   repo-url: https://github.com/febse/ts/
   repo-actions: [edit, issue]
@@ -57,12 +55,6 @@ book:
     - A-01-Log-Approximation.ipynb
     - A-02-Law-of-Iterated-Expectations.ipynb
 
-bibliography: references.bib
-
-filters:
-  - cfvideo
-
-videos-url: "https://manim-videos.manim-videos.workers.dev/videos/{id}.mp4"
 videos-poster-default: posters/default.svg
 
 format:
@@ -70,13 +62,10 @@ format:
     theme:
       light: [cosmo, styles.scss]
       dark: [cosmo, styles.scss]
-    html-math-method: katex
     toc: true
     toc-depth: 3
     number-sections: true
     smooth-scroll: true
-    code-fold: true
-    code-summary: "Show code"
     code-tools: true
     code-copy: true
     code-line-numbers: false
