@@ -42,6 +42,7 @@ book:
         - 03-05-KPSS.ipynb        
     - part: "Volatility Models"
       chapters:
+        - 04-00-AR-Variance.ipynb
         - 04-01a-Volatility-Descriptive.ipynb
         - 04-01b-Volatility-Diagnostics.ipynb
         - 04-01c-GARCH.ipynb
