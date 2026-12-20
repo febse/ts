@@ -60,6 +60,13 @@ These rules define a lightweight standard for working in courses created from th
 - Use readable variable names (no one-letter names except standard math indices).
 - Add brief comments only when they improve learning clarity.
 
+### Plot style
+
+- Every chapter with figures loads `course_lib.plot_theme` (`febse/course-lib`) in a hidden cell
+  (`#| include: false`, then `#ex-class`) before the first figure.
+- Use its names (`C_BLUE`, `C_ORANGE`, `INK`, `MEAN`, `REF`, `BAR`, ...); no literal colours in chapters.
+- Vermillion is for emphasis only (mean, model curve, highlighted area), not for a data series.
+
 ### 5) Mathematical content quality
 
 - State assumptions explicitly before formulas/theorems.

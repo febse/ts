@@ -1,7 +1,7 @@
 """Create stripped class versions of all notebooks in the root folder and of
 the notebooks listed in _quarto.yml.
 
-Only code cells whose first line starts with ``#ex-class``, the headings
+Only code cells whose first line (after any ``#|`` cell options) starts with ``#ex-class``, the headings
 (titles) and the ``:::{.ex-class}`` fenced divs of markdown cells are kept. The results are
 written to ./class under the original file names. Relative figure paths are
 replaced by raw URLs on the main branch of the repository in _variables.yml.
@@ -86,8 +86,9 @@ def extract_kept_parts(text):
 
 
 def is_ex_class_code(cell):
-    first = source_text(cell).lstrip().split("\n", 1)[0]
-    return re.match(r"#\s*ex-class\b", first) is not None
+    # Quarto cell options (`#| ...`) may precede the marker, e.g. `#| include: false`.
+    lines = [line for line in source_text(cell).lstrip().split("\n") if not line.startswith("#|")]
+    return bool(lines) and re.match(r"#\s*ex-class\b", lines[0]) is not None
 
 
 def strip_notebook(nb, base_url, notebook_dir):

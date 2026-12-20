@@ -19,6 +19,9 @@ This directory contains manim scenes for time series visualizations.
 
 ## Rendering Videos
 
+The scenes have their own environment (`videos/pyproject.toml`, with manim). Run the commands below from this
+directory; the book environment in the repository root does not include manim.
+
 ### High Quality (1080p60)
 ```bash
 # Main angular frequency demo
