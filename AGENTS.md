@@ -26,7 +26,7 @@ management and GitHub Actions for CI build checks and GitHub Pages publishing.
 - `references.qmd` / `references.bib` — bibliography.
 - `.github/workflows/pr-build.yml` — stub that calls the reusable build workflow of `febse/course-workflows` (renders the book on every PR to `main`).
 - `.github/workflows/publish.yml` — stub that calls the reusable publish workflow of `febse/course-workflows` (renders and publishes to GitHub Pages on push to `main`).
-- `quarto-extensions.txt` — pinned Quarto extensions; `pyproject.toml` pins `febse/course-lib` (`uv run course-strip-metadata` is used by `.githooks/pre-commit`).
+- `quarto-extensions.txt` — pinned Quarto extensions; `pyproject.toml` pins `febse/course-lib` (`uv run course-strip-metadata` and `uv run course-strip-bib`, which removes Zotero `file` fields from `.bib` files, are used by `.githooks/pre-commit`).
 - Boxes, notes, videos and solutions follow the rules in the `AGENTS.md` of the `courses` extension (`_extensions/febse/courses/AGENTS.md` after installing).
 - `pyproject.toml` / `environment.yml` — Python dependencies (uv / conda).
 

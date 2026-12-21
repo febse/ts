@@ -1,11 +1,16 @@
 #!/bin/sh
 # Strip execution counters and machine-specific metadata from staged notebooks,
+# remove the local `file = {...}` fields (Zotero paths) from staged .bib files,
 # then regenerate the stripped class notebooks and stage them with the commit.
 cd "$(git rev-parse --show-toplevel)" || exit 1
 
 git diff --cached --name-only --diff-filter=ACM -z -- '*.ipynb' |
   xargs -0 -r uv run course-strip-metadata || exit 1
 git diff --cached --name-only --diff-filter=ACM -z -- '*.ipynb' | xargs -0 -r git add
+
+git diff --cached --name-only --diff-filter=ACM -z -- '*.bib' |
+  xargs -0 -r uv run course-strip-bib || exit 1
+git diff --cached --name-only --diff-filter=ACM -z -- '*.bib' | xargs -0 -r git add
 
 uv run python scripts/make_class_notebooks.py || exit 1
 git add class

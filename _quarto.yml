@@ -23,7 +23,7 @@ book:
       chapters:
         - 01-01-Homogeneous-Linear-Difference-Equations.ipynb
         - 01-02-Non-Homogeneous-Difference-Equations.ipynb
-        - 01-03-AR2-Stationarity.ipynb
+        - 01-03-Second-Order-Equations.ipynb
     - part: "ARMA Models"
       chapters:
         - 02-01-Stationarity-Ergodicity.ipynb
@@ -44,8 +44,8 @@ book:
       chapters:
         - 04-00-AR-Variance.ipynb
         - 04-01a-Volatility-Descriptive.ipynb
-        - 04-01b-Volatility-Diagnostics.ipynb
-        - 04-01c-GARCH.ipynb
+        - 04-01b-GARCH.ipynb
+        - 04-01c-Volatility-Diagnostics.ipynb
     # - part: "Seasonality and Spectral Analysis"
     #   chapters:
     #     - 05-01-Seasonality.ipynb
@@ -55,6 +55,8 @@ book:
   appendices:
     - A-01-Log-Approximation.ipynb
     - A-02-Law-of-Iterated-Expectations.ipynb
+    - A-03-Eigenvalues.ipynb
+    - A-04-Uncorrelated-Independent.ipynb
 
 videos-poster-default: posters/default.svg
 
