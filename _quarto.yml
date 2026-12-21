@@ -29,10 +29,10 @@ book:
         - 02-01-Stationarity-Ergodicity.ipynb
         - 02-02-White-Noise-ACF.ipynb
         - 02-03-AR-Processes.ipynb
-        - 02-04-MA-Processes.ipynb
+        - 02-04-Moving-Average.ipynb
         - 02-05-AR1-Variance-Simulation.ipynb
         - 02-06-AIC.ipynb
-        - 02-07-AR1-Mean-Reversion.ipynb
+        - 02-07-AR1-Shocks.ipynb
     - part: "Integrated Processes and Unit Roots"
       chapters:
         - 03-01-Differences.ipynb
@@ -46,17 +46,19 @@ book:
         - 04-01a-Volatility-Descriptive.ipynb
         - 04-01b-GARCH.ipynb
         - 04-01c-Volatility-Diagnostics.ipynb
-    # - part: "Seasonality and Spectral Analysis"
-    #   chapters:
-    #     - 05-01-Seasonality.ipynb
-    #     - 05-02-Spectral-Analysis.ipynb
-    #     - 05-03-Fourier-Regression.ipynb
+    - part: "Seasonality and Spectral Analysis"
+      chapters:
+        - 05-01-Moving-Average.ipynb
+        - 05-01b-Smoothing-Autocorrelation.ipynb
+        - 05-02-Spectral-Analysis.ipynb
+        - 05-03-Fourier-Regression.ipynb
     - references.qmd
   appendices:
     - A-01-Log-Approximation.ipynb
     - A-02-Law-of-Iterated-Expectations.ipynb
     - A-03-Eigenvalues.ipynb
     - A-04-Uncorrelated-Independent.ipynb
+    - A-05-ADF-Trend-Planes.ipynb
 
 videos-poster-default: posters/default.svg
 
