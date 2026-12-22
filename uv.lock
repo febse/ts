@@ -414,8 +414,8 @@ wheels = [
 
 [[package]]
 name = "course-lib"
-version = "0.3.0"
-source = { git = "https://github.com/febse/course-lib?tag=v0.3.0#2e134a16949b1d27fda6441def7fb3a8e22041f6" }
+version = "0.3.1"
+source = { git = "https://github.com/febse/course-lib?tag=v0.3.1#bbb229488e28a86f49dddef7d3ae7bef321370c6" }
 dependencies = [
     { name = "matplotlib" },
     { name = "pyyaml" },
@@ -2381,7 +2381,7 @@ dependencies = [
 [package.metadata]
 requires-dist = [
     { name = "arch", specifier = ">=8.0.0" },
-    { name = "course-lib", git = "https://github.com/febse/course-lib?tag=v0.3.0" },
+    { name = "course-lib", git = "https://github.com/febse/course-lib?tag=v0.3.1" },
     { name = "dash", specifier = ">=3.3.0" },
     { name = "eurostatapiclient", specifier = ">=0.3.0" },
     { name = "jupyter", specifier = ">=1.1.1" },

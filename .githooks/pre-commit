@@ -1,8 +1,12 @@
 #!/bin/sh
-# Strip execution counters and machine-specific metadata from staged notebooks,
+# Update the videos page, strip execution counters and machine-specific metadata from staged notebooks,
 # remove the local `file = {...}` fields (Zotero paths) from staged .bib files,
 # then regenerate the stripped class notebooks and stage them with the commit.
 cd "$(git rev-parse --show-toplevel)" || exit 1
+
+# Collect all videos into the videos notebook and stage it with _quarto.yml.
+uv run course-videos || exit 1
+git add 99-Videos.ipynb _quarto.yml
 
 git diff --cached --name-only --diff-filter=ACM -z -- '*.ipynb' |
   xargs -0 -r uv run course-strip-metadata || exit 1

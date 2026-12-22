@@ -40,6 +40,7 @@ book:
         - 03-04-ADF-Test.ipynb
         - 03-05-KPSS.ipynb        
         - 03-06-Unit-Root-Practice-Problems.ipynb
+        - 03-07-Seasonality-Unit-Root-Exercises.ipynb
     - part: "Volatility Models"
       chapters:
         - 04-00-AR-Variance.ipynb
@@ -48,10 +49,12 @@ book:
         - 04-01c-Volatility-Diagnostics.ipynb
     - part: "Seasonality and Spectral Analysis"
       chapters:
+        - 05-00-Seasonal-Patterns.ipynb
         - 05-01-Moving-Average.ipynb
         - 05-01b-Smoothing-Autocorrelation.ipynb
         - 05-02-Spectral-Analysis.ipynb
         - 05-03-Fourier-Regression.ipynb
+    - 99-Videos.ipynb
     - references.qmd
   appendices:
     - A-01-Log-Approximation.ipynb
