@@ -40,7 +40,7 @@ book:
         - 03-04-ADF-Test.ipynb
         - 03-05-KPSS.ipynb        
         - 03-06-Unit-Root-Practice-Problems.ipynb
-        - 03-07-Seasonality-Unit-Root-Exercises.ipynb
+        # - 03-07-Seasonality-Unit-Root-Exercises.ipynb
     - part: "Volatility Models"
       chapters:
         - 04-00-AR-Variance.ipynb
