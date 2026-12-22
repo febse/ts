@@ -47,6 +47,7 @@ book:
         - 04-01a-Volatility-Descriptive.ipynb
         - 04-01b-GARCH.ipynb
         - 04-01c-Volatility-Diagnostics.ipynb
+        - 04-01d-Volatility-Practice-Problems.ipynb
     - part: "Seasonality and Spectral Analysis"
       chapters:
         - 05-00-Seasonal-Patterns.ipynb
@@ -54,6 +55,7 @@ book:
         - 05-01b-Smoothing-Autocorrelation.ipynb
         # - 05-02-Spectral-Analysis.ipynb
         # - 05-03-Fourier-Regression.ipynb
+        - 05-04-Electricity-Decomposition-Exercises.ipynb
     - 99-Videos.ipynb
     - references.qmd
   appendices:
