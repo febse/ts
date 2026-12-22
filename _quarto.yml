@@ -15,7 +15,6 @@ book:
   sidebar:
     style: docked
     search: true
-    collapse-level: 2
   chapters:
     - index.qmd
     - 00-Statistics-Review.ipynb
@@ -40,6 +39,7 @@ book:
         - 03-03-Spurious-Regression.ipynb
         - 03-04-ADF-Test.ipynb
         - 03-05-KPSS.ipynb        
+        - 03-06-Unit-Root-Practice-Problems.ipynb
     - part: "Volatility Models"
       chapters:
         - 04-00-AR-Variance.ipynb
