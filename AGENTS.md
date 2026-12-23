@@ -53,6 +53,17 @@ These rules define a lightweight standard for working in courses created from th
 - Keep notation consistent within each notebook.
 - Ensure examples are deterministic when possible (set random seeds in simulation cells).
 
+### Writing style
+
+- The primary rule: write in a conversational style. Talk to the student ("you", "we"), ask the
+  questions that they would ask, and let one sentence lead to the next.
+- No punchline headings ("The Problem: ...", "The Solution: ...", "Why It Is Important",
+  "Back to ..."). A heading names the topic of the section in plain words.
+- Every section starts with a short introductory text that describes the problem it deals with,
+  before the first formula, table, figure or code cell.
+- Introductions start from personal, everyday experience (waiting for the bus, sleep, savings,
+  running). Economic examples come after that.
+
 ### 4) Code style in notebooks
 
 - Keep cells focused: one concept/step per cell.
