@@ -57,3 +57,18 @@ Each entry gives the old text (an XXX todo or an earlier wording) and what repla
 ## Not noted in the text
 - `04-01c-GARCH`: "A smaller value of $\lambda$ means that older returns have a greater impact" is backwards (a larger $\lambda$ does). It was not changed.
 - The videos `ts/ar1-shock-memory`, `ts/ar2-unit-root`, `ts/sp500-returns`, `ts/sp500-rolling-volatility` and `ts/arima011-exponential-weights` are not in `videos.json` and have no poster in `posters/ts/`. The titles are guesses.
+
+# One notation for the book and the videos (2026-12-23)
+
+The standard is in `AGENTS.md`, section "Notation". Formulas were changed without (YYY) markers.
+
+- 01-03, A-03: $A = ELE^{-1}$ is now $A = V \Lambda V^{-1}$; the stacked vector $z_t$ is $\mathbf{x}_t$ and the transformed $y_t$ is $\mathbf{z}_t$, as in the video `ts/ar2-unit-root`.
+- 02-01, 02-05: $\gamma_0, \gamma_k$ are now $\gamma(0), \gamma(k)$. 02-05: the sample size $n$ is $T$ (also in the printed output and the plots).
+- 02-06: $\mathcal{N}$ is $N$. 02-01, 03-03, 03-05, 04-00, 04-01b: iid is always written above the $\sim$.
+- 03-01: $\hat{x}_{T+h}$ is $\hat{x}_T(h)$. 03-02: the prediction $\hat{x}_{t+1}$ is $\hat{x}_t(1)$ and the weights $\theta_k^h$ of a general forecast are $c_k$.
+- 03-04: $\rho - 1$ is $\beta_1$ and $\theta_i$ is $\delta_i$ in the ADF regression.
+- 03-05: the stationary component $\varepsilon_t$ is $z_t$. New note: the long-run variance $\omega^2$ is not the GARCH constant $\omega$. The sentence about $\varepsilon_t$ in the videos is deleted.
+- 04-00: $\hat{x}_{t|t-1}$ is $\hat{x}_{t-1}(1)$; the history $\mathcal{H}_{t-1}$ is introduced.
+- 04-01b: half a sentence added, $\theta_1 = -\lambda$ in the ARIMA(0, 1, 1).
+- 05-01: the remainder $e_t$ is $R_t$, as in the video `ts/ma-decomposition`.
+- A-02: $e_t, h^2_t$ are $r_t, \sigma^2_t$ and the horizon $k$ is $h$; the note on the notation is deleted.

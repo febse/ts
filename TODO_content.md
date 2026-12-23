@@ -26,11 +26,8 @@
 
 ## 03-05-KPSS
 
-- [ ] Re-render the two KPSS videos (`ts/kpss-numerator` and `ts/kpss-volatility`) with the notation used in the text:
-  - white noise shocks of the random walk: $u_t$ (now $\varepsilon_t$ in both videos)
-  - residuals $e_t = x_t - \bar{x}$ and $S_t = \sum_{i \leq t} e_i$ already match the text
-
-  Then delete the sentence "In the first two videos the white noise shocks ..." above the videos in 03-05-KPSS.
+- [ ] Publish the 12 re-rendered videos with the new notation (see `marker-changes.md`) together with the book. The scenes
+  are changed and checked in low resolution; the live videos still show the old symbols ($u_t$ is $\varepsilon_t$ in the KPSS videos).
 
 ## 05-ARMA-Fitting
 
