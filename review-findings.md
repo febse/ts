@@ -128,3 +128,113 @@ Checked: the conditional and unconditional variance formulas of the AR(1) in 04-
 - The section on smoothing white noise (Slutsky effect) is moved out of `02-04-Moving-Average.ipynb` into the new chapter `05-01b-Smoothing-Autocorrelation.ipynb` (`@sec-slutsky`). 02-04 ends with a link to it, and the new chapter links back to `@sec-moving-average` and to `@sec-seasonality` (an id added to the heading of 05-01).
 - `_quarto.yml`: the part "Seasonality and Spectral Analysis" is no longer commented out. It lists 05-01, 05-01b, 05-02 and 05-03.
 - The chapters 05-01 to 05-03 contain your own `(YYY)` markers (5, 7 and 4); they are visible in the rendered book until you confirm them. They have not been reviewed yet.
+
+## Whole-book review: problem first (branch `dev-problem-first`)
+
+All 26 listed chapters and the 5 appendices were read in full, except `99-Videos` (generated). Nothing in the chapters has been changed. Each suggestion has a code, so you can answer with a list such as "apply E1-E12, G1, C1".
+
+- **E**: error or broken link, small and safe to fix.
+- **G**: gap, an incomplete note.
+- **S**: structure, so that the chapter starts from a problem and returns to it.
+- **C**: detail to collapse in a `.rigor` box. No chapter uses these boxes yet. Each box leaves one sentence in the text that says what it shows.
+
+### Start here: the changes that help students most
+
+1. **S5, one real series for the ARMA part.** Part 2 has no real time series at all. Students derive moments and never see what they are for.
+2. **G1, 02-04 Moving Average.** Almost only algebra. A sample outline is at the end of this section.
+3. **G3, define ARMA(p, q)** before 03-01 and 03-02 use it.
+4. **S8, split 03-02.** It is by far the longest chapter (about 5,300 words) and mixes stationary and integrated forecasting.
+5. **C1, collapse the matrix algebra in 01-03.** It is the first hard obstacle in the book, and the result can be used without it.
+6. **G2, write the text of 02-07**, or merge it into 02-03.
+7. **E1 to E13**, the errors below.
+
+### Models to copy
+
+Two chapters already work the way you describe:
+
+- **03-03 Spurious Regression**: surprising result, "was this bad luck?", simulation, explanation, what to do about it.
+- **03-02, first third**: the bank manager who must predict tomorrow's balance. The conditional mean appears as the answer to a question.
+
+### Errors and broken links
+
+- **E1, 05-01**: the residual formula is wrong. $\hat{y}_{t,ma}$ is defined as the *detrended* series, $y_t - \hat{T}_t$, but the residual is written as $y_t - \hat{y}_{t,ma} - \hat{S}_t$. It should be $y_t - \hat{T}_t - \hat{S}_t$. The code is correct.
+- **E2, 04-01a, "The Formula"**: the window length was renamed to $l$, but the sums still use $k$.
+- **E3, 04-01b**: "write the $1/t$ inside the sum" should be $1/(t - 1)$, as in the formula.
+- **E4, 03-06**: the exercise "Seasonal Pattern and the ADF Test" is empty, students see only a title. Write it or remove it.
+- **E5, 01-03**: the box "Why is this called a second order difference equation?" has `collapsed=` instead of `collapse=`, so it is open.
+- **E6, broken references**: `@sec-seasonality-unit-root` (05-00), `@sec-fourier-regression` (05-01) and `@sec-seasonality` (05-01b). The first two belong to unlisted drafts (and the id in 03-07 is now `sec-moving-average-operation-unit-root`), the third to a renamed heading (now `@sec-moving-average-operation`).
+- **E7, broken Colab links**: `index.qmd` to `01-03-AR2-Stationarity.ipynb`, and the badge of 05-01 to `05-01-Seasonality.ipynb`. Neither file exists in the root folder.
+- **E8, 13 visible `(YYY)` notes**: 02-02 (1), 03-01 (1), 03-02 (5), 03-03 (1), 03-04 (3), 04-01c (1), A-05 (1).
+- **E9, 04-00**: `N(0, \sigma^2)` without dollar signs is printed as raw LaTeX.
+- **E10, A-02**: says that the GARCH chapter uses $\nu_t = e^2_t - h^2_t$. It does not. The appendix also writes $h^2_t, e_t$ where the chapter writes $\sigma^2_t, r_t$.
+- **E11, 05-01**: `fig-label` should be `fig-cap`; the first figure has no caption.
+- **E12, 00**: the simulated example has the values 0, 1, 2 with other probabilities than the table above it, and the variable `E_x` is later overwritten with a sample mean. The equation for $y_i$ is printed twice.
+- **E13, typos**: 03-04 ("solution fo", "back to to"), 04-01b ("depends only the returns", "at this point it time"), 05-00 ("lot ot", "patters", "tends"), 04-01c ("shows that their tails", unclear "their"), A-03 ("is saying that the matrix").
+
+### Gaps (incomplete notes)
+
+- **G1, 02-04**: no motivation, no intuition for the cut-off of the ACF, no invertibility. The simulation at the end has no text.
+- **G2, 02-07**: one equation, code and two videos. Missing: what regression to the mean is, and why a high value is followed by a lower one *on average* although nothing pulls it down on purpose. The darts game is a good opening problem.
+- **G3, ARMA(p, q)**: never defined on its own. 03-01 defines ARIMA as "a stationary ARMA model" of the differences.
+- **G4, 02-03**: the Yule-Walker equations are derived but not used. One example answers "why?": put the sample autocorrelations into the equations and solve for $\phi_1$ and $\phi_2$.
+- **G5, 02-03**: the PACF is explained with income, age and experience, and never computed for a time series step by step.
+- **G6, 02-06**: no code, no numbers and no time series. Add a comparison of ARMA models for one series.
+- **G7, 02-01**: the link between $|\phi_1| < 1$ and the summability condition (already in `TODO_content.md`).
+- **G8, 03-05**: the long-run variance and `nlags=4` are not explained in the text. A short guide is missing: both tests agree, only one rejects, both reject.
+- **G9, 03-02**: how forecast intervals behave for an integrated series. The contrast (the AR(1) interval levels off, the random walk interval grows with $\sqrt{h}$) is the main practical message and is not stated.
+- **G10, 05-00**: the last practice item stops after "a break in the seasonal pattern,".
+- **G11, 04-01b**: the videos on the t-distribution interrupt the explanation of $\omega$. The estimated parameters are not interpreted in units that students can picture, for example "a shock loses half of its effect after ... days".
+- **G12, 02-02**: it computes the ACF of noise only. Without a series that *has* autocorrelation the plot has nothing to be compared with.
+
+### Structure: from a problem to the theory
+
+- **S1, 00 Statistics Review**: opens with four videos and no text. Open with the question of the book: we have one series, what can we say about its next value? Then say which review topic answers which part (mean: best guess; variance: how wrong; conditional distribution: what the past tells us).
+- **S2, 01-01**: good, the bank account is concrete. Only state the question at the start: does the starting amount still matter after many years?
+- **S3, 01-02**: starts well, then leaves the account for general $x_{t + j}$. Do one deposit of 10 with numbers first (10, 5, 2.5, ...), then the formula. The text uses "characteristic equation" and "stationary" before they are defined.
+- **S4, 01-03**: open with a problem that needs two lags, for example a customer who reacts to the balances of the last two months. Order: two paths after a shock, the roots as the tool that predicts what we saw, the unit root case. The matrix part comes last (C1).
+- **S5, 02-01 to 02-07**: use **US GDP growth** (quarterly, 1959 to 2009, `statsmodels.datasets.macrodata`) as the running example. It needs no download. I checked it: 202 values, autocorrelations 0.30 and 0.24 at lags 1 and 2 (band ±0.14), ADF p-value below 0.001. The AIC chooses AR(2) and the BIC AR(1), so the example also gives 02-06 a real decision.
+  - 02-01: we see one history of the economy. When may we average over time?
+  - 02-02: is there anything in GDP growth that helps to predict the next quarter?
+  - 02-03: which AR model produces such autocorrelations?
+  - 02-06: AR(1) or AR(2)?
+- **S6, 02-01**: the same simulation is shown three times in the order AR(1), noise, random level, and the AR(1) is used before it is introduced. Suggested order: noise (simplest), random level (the time average fails), AR(1) (dependence that dies out).
+- **S7, 02-05**: the title is a method, the problem is hidden at the end: a 95% confidence interval for the mean that covers the truth much less often. Start there.
+- **S8, 03-02**: split in two. *Forecasting ARMA processes* (bank manager, AR(1), MA(1)) closes Part 2. *Forecasting ARIMA processes* stays in Part 3 after 03-01.
+- **S9, 03-01**: open with a question, for example "prices or inflation?", before the table of lags. The ARIMA definition sits between two sections on constants; move it to the end.
+- **S10, 03-04**: open with the question left by 03-03: how do we know that a series is a random walk before we run a regression? Now it opens with a definition.
+- **S11, 03-05**: open with the weakness of the ADF test: not rejecting a unit root does not prove it. KPSS turns the question around.
+- **S12, 04-00 to 04-01c**: state one question for the part in 04-00: how large could tomorrow's loss be? 04-01c (constant variance fails) reads more naturally before 04-01b (GARCH). You placed it after GARCH, so this is only an option.
+- **S13, 05-01**: decomposes a synthetic series. Use a real one and keep the synthetic series as a check, because there the true components are known. The electricity data should stay reserved for the exercise.
+- **S14, 05-01b**: good idea, hidden problem. Open with the plot of the waves and ask "what causes this cycle?", then reveal that the data are noise.
+
+### Details to collapse at first reading
+
+- **C1, 01-03**: from "AR(2) as a Vector AR(1) Process" to "How to get to the original variables?" (five sections). Keep in the text: each root behaves like the $\phi$ of its own AR(1), so shocks die out only if all roots are below one in absolute value.
+- **C2, 02-01**: strict stationarity (keep one sentence) and the ergodicity theorem. Keep: time averages work if the dependence dies out.
+- **C3, 02-03**: the rules for expectations (move them to 00 and link), the $\gamma(2)$ derivation, and the income regression.
+- **C4, 02-05**: the bias formula and the Newey-West formula. Keep the coverage simulation.
+- **C5, 02-06**: "Technical Details" and the derivative that gives $\hat{\beta}$. Keep: the fit to old data is too optimistic, by about one unit per parameter.
+- **C6, 03-01**: the four cases of the second difference and "A Constant in the Second Difference".
+- **C7, 03-02**: the general Wold variance, the closed form for the ARMA(1, 1) forecast, and the third hand-computed example, ARIMA(1, 1, 2). The Python check at the end covers it.
+- **C8, 03-04**: the algebra of the trend regression and the general AR(p) form. Keep the AR(2) step, because it explains where the lagged differences come from.
+- **C9, 04-01b**: the ARCH parameter conditions. The recursion and the moments are already collapsed. Move the result $\omega / (1 - \alpha - \beta)$ out of the box, since the text uses it.
+- **C10, 05-01b**: the proof of the autocorrelation formula. Keep the overlap argument (two neighbouring windows share $m - 1$ values).
+
+### Correction to the plan
+
+I proposed the UK inflation data in `data/` for Part 2. They do not fit: the series is seasonal and not stationary in the full sample, and the simple ARMA models that I tried leave clear autocorrelation in the residuals (Ljung-Box p-values of 0.005 or less). They remain useful for Part 3 or Part 5.
+
+### Sample: new outline for 02-04 Moving Average
+
+**Problem.** Inflation jumps in one quarter. How long does the jump affect the *change* of inflation? Data: change of US CPI inflation from `macrodata`, 201 values.
+
+1. **Look at the data.** Plot the series and its ACF. One clear negative value at lag 1 ($-0.43$), then mostly small values; lags 3 and 4 are slightly outside the band. The ACF of an AR(1) with the same first value would alternate and fade: $-0.43, 0.18, -0.08$.
+2. **Intuition.** Suppose a one-time price shock raises inflation in this quarter only. The change of inflation is positive now, negative in the next quarter, then the shock is gone. The process has a memory of one period.
+3. **A small example by hand.** Four shocks, $\theta_1 = -0.6$, a short table of $e_t$, $e_{t - 1}$ and $x_t$. Mark the shock that two neighbouring values share, and show that values two periods apart share none.
+4. **The model.** Definition of the MA(1). Then $\rho(1) = \theta_1 / (1 + \theta_1^2)$ and $\rho(k) = 0$ for $k > 1$, as the answer to "why does the ACF stop?". The line-by-line derivation goes into a `.rigor` box.
+5. **Back to the data.** The estimate is $\hat{\theta}_1 = -0.63$, which implies $\rho(1) = -0.45$, close to the observed $-0.43$.
+6. **A puzzle: two models, one ACF.** Solving $\theta_1 / (1 + \theta_1^2) = -0.43$ gives $-0.57$ and $-1.76$. Which one do we take? This motivates invertibility, $|\theta_1| < 1$: only then can we recover the shocks from the past data, which forecasting needs.
+7. **More terms.** The MA(q): the ACF stops after lag $q$. Then a short definition of the ARMA(p, q) (closes G3).
+8. **Summary and exercise.** AR: the ACF fades, the PACF stops. MA: the reverse. Exercise: which model for GDP growth?
+
+Not needed at first reading: the derivation in step 4 and the general MA(q) moments.
