@@ -1,5 +1,9 @@
 # Content to add
 
+## 01-03-Second-Order-Equations
+
+- [ ] Add a simulation of Samuelson's multiplier-accelerator model (opening cell, @SAMUELSON1939InteractionsMultiplierAnalysis): a code cell that computes the path of $Y_t = 1.2\, Y_{t-1} - 0.4\, Y_{t-2} + G$ after $G$ rises from 20 to 22 and plots it with the old level 100 and the new level 110 as reference lines, so that the overshooting above 110 is visible. Optionally let the student change the consumption share (0.8) and the accelerator (0.5) to get monotone, oscillating and explosive paths.
+
 ## 02-01-Stationarity-Ergodicity
 
 - [ ] Link the summability condition in the theorem on ergodicity for the mean (`thm-ergodicity-mean`) to the stationarity condition $|\phi| < 1$ of the AR(1) process. For a stationary AR(1), $\gamma(h) = \phi^{|h|} \gamma(0)$, so the sum of the absolute autocovariances is a geometric series (see `thm-geometric-series` in 01b):
