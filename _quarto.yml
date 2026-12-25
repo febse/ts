@@ -23,6 +23,7 @@ book:
         - 01-01-Homogeneous-Linear-Difference-Equations.ipynb
         - 01-02-Non-Homogeneous-Difference-Equations.ipynb
         - 01-03-Second-Order-Equations.ipynb
+        - 01-04-Vector-AR1-Representation.ipynb
     - part: "ARMA Models"
       chapters:
         - 02-01-Stationarity-Ergodicity.ipynb
@@ -64,6 +65,7 @@ book:
     - A-03-Eigenvalues.ipynb
     - A-04-Uncorrelated-Independent.ipynb
     - A-05-ADF-Trend-Planes.ipynb
+    - A-06-Expectation-Rules.ipynb
 
 videos-poster-default: posters/default.svg
 
