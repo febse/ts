@@ -12,16 +12,16 @@
   \sum_{h=-\infty}^{\infty} |\gamma(h)| = \gamma(0) \frac{1 + |\phi|}{1 - |\phi|} < \infty
   $$
 
-  So $|\phi| < 1$ gives both stationarity and ergodicity for the mean. The autocovariances are derived only later, in 02-03-AR-Processes.
+  So $|\phi| < 1$ gives both stationarity and ergodicity for the mean. The autocovariances are derived only later, in 02-03a-AR1-Process.
 
 ## ARMA part
 
 - [ ] Define the mixed ARMA(p, q) model and derive the mean, variance and autocovariances of the ARMA(1, 1). The chapter 03-02-ARIMA-Forecasting uses this model, but no chapter defines it.
-- [ ] Derive the mean, variance and autocovariances of the general MA(q) in 02-04-Moving-Average. Only the MA(1) is derived now.
+- [x] Derive the mean, variance and autocovariances of the general MA(q). Done in 02-04b-MA2-ARMA-Processes, together with the MA(2).
 - [ ] Decide whether the notebook on model fitting (05-ARMA-Fitting) should be in the book. 02-06-AIC refers to it, but it is not listed in `_quarto.yml`.
 - [ ] Show the Yule-Walker equations for the AR(p) process in more detail.
 
-- [ ] MA: explain ambiguity of the MA(1) model and how to resolve it imposing the invertibility condition $|\theta| < 1$ (see 02-04-Moving-Average). Show why the autocovariances of the MA(1) are the same for $\theta$ and $1/\theta$ and that the autocorrelation can be at most 0.5 in absolute value. 
+- [ ] MA: explain ambiguity of the MA(1) model and how to resolve it imposing the invertibility condition $|\theta| < 1$ (see 02-04a-MA1-Process). Show why the autocovariances of the MA(1) are the same for $\theta$ and $1/\theta$ and that the autocorrelation can be at most 0.5 in absolute value. 
 
 
 ## Forecasting
