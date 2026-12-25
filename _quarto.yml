@@ -24,19 +24,25 @@ book:
         - 01-02-Non-Homogeneous-Difference-Equations.ipynb
         - 01-03-Second-Order-Equations.ipynb
         - 01-04-Vector-AR1-Representation.ipynb
-    - part: "ARMA Models"
+    - part: "Stationarity and Autocorrelation"
       chapters:
         - 02-01-Stationarity-Ergodicity.ipynb
         - 02-02-White-Noise-ACF.ipynb
+    - part: "Autoregressive Models"
+      chapters:
         - 02-03a-AR1-Process.ipynb
         - 02-03b-AR2-Process.ipynb
-        - 02-03c-Partial-Autocorrelation.ipynb
-        - 02-04a-MA1-Process.ipynb
-        - 02-04b-MA2-ARMA-Processes.ipynb
+        - 02-03c-ARp-Process.ipynb
         - 02-05-AR1-Variance-Simulation.ipynb
-        - 02-06-AIC.ipynb
         - 02-07-AR1-Shocks.ipynb
-        - 02-08-ARMA-Practice-Problems.ipynb
+        - 02-03d-AR-Practice-Problems.ipynb
+    - part: "Moving Average and ARMA Models"
+      chapters:
+        - 02-04a-MA1-Process.ipynb
+        - 02-04b-MA2-Process.ipynb
+        - 02-04c-MAq-Process.ipynb
+        - 02-06-AIC.ipynb
+        - 02-04d-MA-Practice-Problems.ipynb
     - part: "Integrated Processes and Unit Roots"
       chapters:
         - 03-01-Differences.ipynb
