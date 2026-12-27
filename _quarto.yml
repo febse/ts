@@ -47,12 +47,16 @@ book:
     - part: "Integrated Processes and Unit Roots"
       chapters:
         - 03-01-Differences.ipynb
-        - 03-02-ARIMA-Forecasting.ipynb
         - 03-03-Spurious-Regression.ipynb
         - 03-04-ADF-Test.ipynb
         - 03-05-KPSS.ipynb        
         - 03-06-Unit-Root-Practice-Problems.ipynb
         # - 03-07-Seasonality-Unit-Root-Exercises.ipynb
+    - part: "Forecasting"
+      chapters:
+        - 03-08a-ARMA-Forecasting.ipynb
+        - 03-08b-ARMA-Forecasting-Theory.ipynb
+        - 03-08c-ARIMA-Forecasting.ipynb
     - part: "Volatility Models"
       chapters:
         - 04-00-AR-Variance.ipynb

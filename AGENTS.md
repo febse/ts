@@ -76,7 +76,7 @@ These rules define a lightweight standard for working in courses created from th
 One notation for the book and for the videos (scenes in `ts/` of the animations repository).
 
 - Series $x_t$, shock $e_t$ with variance $\sigma^2$. Constant $\phi_0$, coefficients $\phi_1, \ldots, \phi_p$ and $\theta_1, \ldots, \theta_q$ (MA terms with a plus sign). Plain $\phi$ only in 01-01 and 01-02.
-- $y_t$ only where a second letter is needed: the integrated series next to its differences (03-02 and the exponential weights video), the response in a regression (03-03), an observed seasonal series $y_t = T_t + S_t + R_t$ (03-06, 05-xx).
+- $y_t$ only where a second letter is needed: the integrated series next to its differences (03-08c and the exponential weights video), the response in a regression (03-03), an observed seasonal series $y_t = T_t + S_t + R_t$ (03-06, 05-xx).
 - Autocovariance $\gamma(k)$, autocorrelation $\rho(k)$, long-run variance $\omega^2$ (not the GARCH constant $\omega$), sample size $T$.
 - $E(\cdot)$ with round brackets, square brackets only if there are round ones inside, e.g. $E\left[E_t(x_{t+h})\right]$. $e_t \overset{iid}{\sim} N(0, \sigma^2)$, or $e_t \sim WN(\sigma^2)$ if the shocks are only uncorrelated.
 - $E_{t-1}(\cdot) = E(\cdot \mid \mathcal{H}_{t-1})$, where $\mathcal{H}_{t-1}$ is the history up to $t - 1$. Forecast made at $t$ for $h$ periods ahead: $\hat{x}_t(h)$. (The exponential weights video writes $\hat{y}_{t+1}$ for $\hat{y}_t(1)$.)

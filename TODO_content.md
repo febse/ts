@@ -16,7 +16,7 @@
 
 ## ARMA part
 
-- [ ] Define the mixed ARMA(p, q) model and derive the mean, variance and autocovariances of the ARMA(1, 1). The chapter 03-02-ARIMA-Forecasting uses this model, but no chapter defines it.
+- [ ] Define the mixed ARMA(p, q) model and derive the mean, variance and autocovariances of the ARMA(1, 1). The chapter 03-08c-ARIMA-Forecasting uses this model, but no chapter defines it.
 - [x] Derive the mean, variance and autocovariances of the general MA(q). Done in 02-04c-MAq-Process, the MA(2) in 02-04b-MA2-Process.
 - [ ] Decide whether the notebook on model fitting (05-ARMA-Fitting) should be in the book. 02-06-AIC refers to it, but it is not listed in `_quarto.yml`.
 - [ ] Show the Yule-Walker equations for the AR(p) process in more detail.
@@ -26,7 +26,7 @@
 
 ## Forecasting
 
-- [ ] Revisit ARIMA forecasting in 03-02-ARIMA-Forecasting and explain standard errors in arima forecasts
+- [ ] Revisit ARIMA forecasting in 03-08c-ARIMA-Forecasting and explain standard errors in arima forecasts
 
 ## 03-05-KPSS
 
