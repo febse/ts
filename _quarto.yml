@@ -41,6 +41,7 @@ book:
         - 02-04a-MA1-Process.ipynb
         - 02-04b-MA2-Process.ipynb
         - 02-04c-MAq-Process.ipynb
+        - 02-04e-Wold-Decomposition.ipynb
         - 02-06-AIC.ipynb
         - 02-04d-MA-Practice-Problems.ipynb
     - part: "Integrated Processes and Unit Roots"
