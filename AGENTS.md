@@ -79,7 +79,7 @@ One notation for the book and for the videos (scenes in `ts/` of the animations 
 - $y_t$ only where a second letter is needed: the integrated series next to its differences (03-08c and the exponential weights video), the response in a regression (03-03), an observed seasonal series $y_t = T_t + S_t + R_t$ (03-06, 05-xx).
 - Autocovariance $\gamma(k)$, autocorrelation $\rho(k)$, long-run variance $\omega^2$ (not the GARCH constant $\omega$), sample size $T$.
 - $E(\cdot)$ with round brackets, square brackets only if there are round ones inside, e.g. $E\left[E_t(x_{t+h})\right]$. $e_t \overset{iid}{\sim} N(0, \sigma^2)$, or $e_t \sim WN(\sigma^2)$ if the shocks are only uncorrelated.
-- $E_{t-1}(\cdot) = E(\cdot \mid \mathcal{H}_{t-1})$, where $\mathcal{H}_{t-1}$ is the history up to $t - 1$. Forecast made at $t$ for $h$ periods ahead: $\hat{x}_t(h)$. (The exponential weights video writes $\hat{y}_{t+1}$ for $\hat{y}_t(1)$.)
+- $E_{t-1}(\cdot) = E(\cdot \mid \mathcal{H}_{t-1})$, where $\mathcal{H}_{t-1}$ is the history up to $t - 1$. Forecast made at $t$ for $h$ periods ahead: $\hat{x}_{t+h \mid t}$, so $\hat{x}_{t+1 \mid t}$ for one period ahead. (The exponential weights video writes $\hat{y}_{t+1}$ for $\hat{y}_{t+1 \mid t}$.)
 - Volatility: return $r_t = \sigma_t z_t$ with the standardized shock $z_t$, $\sigma^2_t = \omega + \alpha r^2_{t-1} + \beta \sigma^2_{t-1}$. Do not use $e_t$ or $\varepsilon_t$ for either.
 - Matrices: $\mathbf{x}_t = (x_t, x_{t-1})'$, $A = V \Lambda V^{-1}$, $\mathbf{z}_t = V^{-1} \mathbf{x}_t$.
 - Dickey-Fuller regression: $\beta_1$ for $x_{t-1}$, $\delta_i$ for the lagged differences. KPSS: $x_t = r_t + z_t$, random walk shocks $u_t$, residuals $e_t = x_t - \bar{x}$.
