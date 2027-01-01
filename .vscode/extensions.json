@@ -4,6 +4,7 @@
         "REditorSupport.r",
         "RDebugger.r-debugger",
         "Mikhail-Arkhipov.r",
-        "mechatroner.rainbow-csv"
+        "mechatroner.rainbow-csv",
+        "febse.accept-marked-changes"
     ]
 }
