@@ -29,6 +29,7 @@ management and GitHub Actions for CI build checks and GitHub Pages publishing.
 - `quarto-extensions.txt` — pinned Quarto extensions; `pyproject.toml` pins `febse/course-lib` (`uv run course-videos` regenerates `99-Videos.ipynb` in `.githooks/pre-commit`, so do not edit that notebook by hand; `uv run course-strip-metadata` and `uv run course-strip-bib`, which removes Zotero `file` fields from `.bib` files, are used by `.githooks/pre-commit`).
 - Boxes, notes, videos and solutions follow the rules in the `AGENTS.md` of the `courses` extension (`_extensions/febse/courses/AGENTS.md` after installing).
 - `pyproject.toml` / `environment.yml` — Python dependencies (uv / conda).
+- `.vscode/extensions/accept-marked-changes/` — copy of [febse/accept-marked-changes](https://github.com/febse/accept-marked-changes) v0.1.0, which accepts changes marked with `(YYY)` (Ctrl+Alt+Y). It is not on the Marketplace, so VS Code recommends it from this folder. Do not edit it here.
 
 ## Project Rules
 
